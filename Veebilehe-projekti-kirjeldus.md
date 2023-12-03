@@ -3,6 +3,8 @@ Meie veebilehel on lihtsad, taskukohased ja maitsvad retseptid tudengitele. Vali
 Tiimiliikmeteks on Ann Marleen Varul, Kärt Trinity Sillaots ja Oliver Pontus.
 
 Tööjaotus:
-Ann: vegan retseptid, enda lehe CSS
-Trinity: lihaga retseptid, wiki, aruannete esitamine, enda lehe CSS
-oliver: avaleht, enda lehe CSS
+Ann: vegan retseptid, enda lehe CSS, üldine CSS
+
+Trinity: lihaga retseptid, wiki, aruannete esitamine, enda lehe CSS, üldine CSS
+
+oliver: avaleht, enda lehe CSS, üldine CSS
